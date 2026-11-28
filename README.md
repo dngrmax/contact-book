@@ -19,7 +19,7 @@
 
 1. Клонировать репозиторий:
 
-   `git clone <URL репозитория>`
+   `git clone https://github.com/dngrmax/contact-book`
 
 2. Перейти в директорию проекта:
 
